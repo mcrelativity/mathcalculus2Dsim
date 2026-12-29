@@ -1,11 +1,4 @@
 # Modelo Diferencial de Movimiento 3D y 2D
-### ABPro — Cálculo Diferencial | INACAP
-
-**Integrantes:** Shaira Camacho · Emiliano Gómez · Gabriel Paredes · Vicente Schute
-**Docente:** Fernando Gaitero
-**Carrera:** Ingeniería Informática
-
----
 
 ## 📐 Modelo Matemático
 
@@ -149,10 +142,3 @@ función directamente.
 - Cámara orbital con el mouse y zoom con la rueda.
 
 ---
-
-## 🔗 Fuentes utilizadas
-
-1. Stewart, J. (2012). *Cálculo: Trascendentes tempranas* (7a ed.). Cengage Learning.
-2. Documentación SymPy (cálculo simbólico): https://docs.sympy.org/latest/index.html
-3. Documentación Matplotlib: https://matplotlib.org/stable/api/pyplot_summary.html
-4. Documentación Pygame: https://www.pygame.org/docs/
